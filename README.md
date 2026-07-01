@@ -1,5 +1,22 @@
 # 🎮 2048 game - AWS EKS Setup
 
+---
+
+<div align="center">
+
+![AWS EKS](https://img.shields.io/badge/AWS%20EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white)
+![Amazon VPC](https://img.shields.io/badge/VPC-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![IAM](https://img.shields.io/badge/IAM-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Amazon EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![AWS Fargate](https://img.shields.io/badge/Fargate-FF9900?style=for-the-badge&logo=awsfargate&logoColor=white)
+![Application Load Balancer](https://img.shields.io/badge/ALB-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge&logo=awscloudformation&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+
+</div>
+
+---
+
 ## Pre-requisites
 
 Before getting started, make sure you have the following installed and configured:
